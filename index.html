@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Wizard Letter</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- Start Screen -->
+
+<div id="startScreen">
+
+    <h1>⚡ Enter the Wizarding World ⚡</h1>
+
+    <button id="startBtn">
+        Begin Adventure
+    </button>
+
+</div>
+
+<!-- Sounds -->
+
+<audio id="bgMusic" loop>
+    <source src="sounds/theme.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="owlSound">
+    <source src="sounds/owl.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="magicSound">
+    <source src="sounds/magic.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="revealSound">
+    <source src="sounds/reveal.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Owl -->
+
+<div id="owl">
+
+    <img
+        src="images/owl.png"
+        id="owlImage"
+        alt="owl">
+
+    <img
+        src="images/envelope.png"
+        id="carriedLetter"
+        alt="letter">
+
+</div>
+
+<!-- Letter Area -->
+
+<div id="letterContainer">
+
+    <div id="letter">
+
+        <img
+            src="images/envelope.png"
+            alt="letter">
+
+    </div>
+
+    <div id="parchment">
+
+        <img
+            src="images/parchment.png"
+            alt="parchment">
+
+        <div id="secretMessage">
+
+            Secret message ahead...
+            <br>
+            Only a true wizard can see it.
+
+        </div>
+
+        <div id="hiddenText">
+
+            ✨ Chotu Don 🤏 ✨
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Spell Box -->
+
+<div id="spellBox">
+
+    <input
+        type="text"
+        id="spellInput"
+        placeholder="Cast a spell...">
+
+</div>
+
+<!-- Wand -->
+
+<div id="wand">
+
+    <img
+        src="images/wand.png"
+        alt="wand">
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

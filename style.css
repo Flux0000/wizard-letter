@@ -1,0 +1,331 @@
+body{
+
+    margin:0;
+    overflow:hidden;
+    height:100vh;
+
+    background:url("images/background.jpg");
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    font-family:'Times New Roman',serif;
+}
+
+/* ======================
+   START SCREEN
+====================== */
+
+#startScreen{
+
+    position:fixed;
+
+    width:100%;
+    height:100%;
+
+    background:
+    linear-gradient(
+    rgba(0,0,0,.85),
+    rgba(0,0,0,.85));
+
+    z-index:99999;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+}
+
+#startScreen h1{
+
+    font-size:50px;
+
+    text-shadow:
+    0 0 15px gold,
+    0 0 30px gold;
+}
+
+#startBtn{
+
+    margin-top:20px;
+
+    padding:20px 40px;
+
+    font-size:22px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+#startBtn:hover{
+
+    transform:scale(1.1);
+}
+
+/* ======================
+   OWL
+====================== */
+
+#owl{
+
+    position:absolute;
+
+    top:120px;
+
+    left:-400px;
+
+    z-index:10;
+
+    animation:flyIn 8s forwards;
+}
+
+#owlImage{
+
+    width:260px;
+}
+
+#carriedLetter{
+
+    position:absolute;
+
+    width:120px;
+
+    left:130px;
+
+    bottom:-20px;
+}
+
+@keyframes flyIn{
+
+    0%{
+
+        left:-400px;
+        top:120px;
+    }
+
+    100%{
+
+        left:35%;
+        top:120px;
+    }
+}
+
+/* Owl leaves */
+
+.flyAway{
+
+    animation:
+    leaveScene 4s forwards !important;
+}
+
+@keyframes leaveScene{
+
+    0%{
+
+        left:35%;
+        top:120px;
+
+        opacity:1;
+    }
+
+    100%{
+
+        left:120%;
+        top:-250px;
+
+        opacity:0;
+    }
+}
+
+/* ======================
+   LETTER
+====================== */
+
+#letterContainer{
+
+    position:absolute;
+
+    top:55%;
+
+    left:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    display:none;
+}
+
+#letter img{
+
+    width:350px;
+
+    animation:
+    float 3s infinite;
+}
+
+@keyframes float{
+
+    0%{
+        transform:
+        translateY(0);
+    }
+
+    50%{
+        transform:
+        translateY(-15px);
+    }
+
+    100%{
+        transform:
+        translateY(0);
+    }
+}
+
+/* ======================
+   PARCHMENT
+====================== */
+
+#parchment{
+
+    display:none;
+
+    position:relative;
+}
+
+#parchment img{
+
+    width:550px;
+}
+
+#secretMessage{
+
+    position:absolute;
+
+    top:220px;
+
+    left:60px;
+
+    width:420px;
+
+    text-align:center;
+
+    font-size:28px;
+
+    color:#111;
+
+    font-weight:bold;
+
+    text-shadow:
+    1px 1px 2px rgba(255,255,255,.3);
+}
+
+#hiddenText{
+
+    position:absolute;
+
+    bottom:120px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:65px;
+
+    font-weight:bold;
+
+    color:#ffcc00;
+
+    opacity:0;
+
+    transition:2s;
+
+    text-shadow:
+    0 0 10px black,
+    0 0 20px black,
+    0 0 30px #ffcc00,
+    0 0 60px #ffcc00;
+}
+
+/* ======================
+   SPELL BOX
+====================== */
+
+#spellBox{
+
+    position:absolute;
+
+    bottom:25px;
+
+    left:50%;
+
+    transform:
+    translateX(-50%);
+}
+
+#spellInput{
+
+    width:320px;
+
+    padding:15px;
+
+    font-size:18px;
+
+    border:none;
+
+    border-radius:12px;
+}
+
+/* ======================
+   WAND
+====================== */
+
+#wand{
+
+    position:fixed;
+
+    right:20px;
+
+    bottom:20px;
+
+    z-index:9999;
+}
+
+#wand img{
+
+    width:100px;
+
+    cursor:pointer;
+
+    filter:
+    drop-shadow(0 0 10px gold)
+    drop-shadow(0 0 25px cyan);
+
+    animation:
+    wandGlow 2s infinite;
+}
+
+@keyframes wandGlow{
+
+    0%{
+        transform:rotate(-5deg);
+    }
+
+    50%{
+        transform:rotate(5deg);
+    }
+
+    100%{
+        transform:rotate(-5deg);
+    }
+}
